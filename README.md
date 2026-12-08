@@ -13,7 +13,7 @@ I study **Applied Informatics** at Howest in Bruges, in the **Security Developme
 <a href="https://xanderverbeke.be/projects/honeypot-infrastructure"><img src="assets/project-honeypot-infrastructure.png" alt="Honeypot Infrastructure" width="49%"></a>
 <a href="https://xanderverbeke.be/projects/elk-stack-log-server"><img src="assets/project-elk-stack-log-server.png" alt="ELK Stack Log Server" width="49%"></a>
 <a href="https://xanderverbeke.be/projects/lustige-velodroom"><img src="assets/project-lustige-velodroom.png" alt="Booking Platform" width="49%"></a>
-<a href="https://xanderverbeke.be/projects/portfolio-v2"><img src="assets/project-portfolio-v2.png" alt="Portfolio" width="49%"></a>
+<a href="https://xanderverbeke.be/projects/portfolio"><img src="assets/project-portfolio.png" alt="Portfolio" width="49%"></a>
 
 <sub>More on <a href="https://xanderverbeke.be/projects">xanderverbeke.be/projects</a></sub>
 
